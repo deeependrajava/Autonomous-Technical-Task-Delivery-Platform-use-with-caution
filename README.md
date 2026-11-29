@@ -1,2 +1,1 @@
-# Autonomous-Technical-Task-Delivery-Platform-use-with-caution
-A system that:  Generates technical tasks automatically. Prioritizes them using product rules. Creates GitHub issues. Generates implementation proposals. Creates feature branches. Executes CI/CD validation. Opens pull requests to pre-production branches. Uses OAuth-secured authentication. Provides stakeholder visibility dashboards. Maintains ....
+Rule-based AI workflow engine that triages product requirements into GitHub issues, architecture proposals, and automated feature branches.
